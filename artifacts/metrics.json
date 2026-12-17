@@ -1,0 +1,184 @@
+{
+  "name": "Helios-G2-50M",
+  "architecture": "Helios-G2-50M (Zero Attention): 4-Layer BiConvGRU Prompt Encoder + 8-Slot Sigmoid Semantic Extractor (3,072-float prompt memory) -> Dynamic Multi-Slot Hyper-FiLM & Prompt-Seeded GRU States into 8-Layer Dual-Scale Causal Conv (k=3,k=7) + cuDNN GRU + DeepSeek-V3 1 Shared & Top-2 of 8 Sigmoid-Routed SwiGLU MoE Decoder",
+  "tokenizer": "Dual-Domain: 8,192-vocab English Prompt Byte-BPE + 576-token Lossless Structured SVG Geometry/Color/Gradient AST",
+  "paramCount": 50305168,
+  "activeDecoderParams": 15699016,
+  "valLoss": 1.23818,
+  "validSvgRate": 1.0,
+  "trainMinutes": 52.5,
+  "totalWallMinutes": 53.1,
+  "steps": 4830,
+  "tokensSeen": 70398246,
+  "datasets": [
+    "wexhi/text-to-svg",
+    "xingxm/SVGX-Core-250k",
+    "starvector/svg-emoji",
+    "starvector/text2svg-stack"
+  ],
+  "kaggleKernel": "kaiferen/svg50m-workspace-neon",
+  "curve": [
+    {
+      "step": 636,
+      "elapsedMin": 7.01,
+      "valLoss": 1.96676
+    },
+    {
+      "step": 1285,
+      "elapsedMin": 14.0,
+      "valLoss": 1.6145
+    },
+    {
+      "step": 1932,
+      "elapsedMin": 21.01,
+      "valLoss": 1.45483
+    },
+    {
+      "step": 2576,
+      "elapsedMin": 28.0,
+      "valLoss": 1.36275
+    },
+    {
+      "step": 3227,
+      "elapsedMin": 35.01,
+      "valLoss": 1.29614
+    },
+    {
+      "step": 3873,
+      "elapsedMin": 42.0,
+      "valLoss": 1.25686
+    },
+    {
+      "step": 4515,
+      "elapsedMin": 49.01,
+      "valLoss": 1.24418
+    },
+    {
+      "step": 4830,
+      "elapsedMin": 52.5,
+      "valLoss": 1.23818
+    }
+  ],
+  "refCheck": {
+    "prompt": "a red rocket in space",
+    "prompt_ids": [
+      68,
+      482,
+      2736,
+      299,
+      1386
+    ],
+    "slot0_first4": [
+      -1.655482,
+      -0.306628,
+      -0.676658,
+      -1.19882
+    ],
+    "slot7_first4": [
+      -0.204228,
+      0.250926,
+      0.139408,
+      0.615645
+    ],
+    "step0_top5_ids": [
+      3,
+      6,
+      4,
+      5,
+      224
+    ],
+    "step0_top5_logits": [
+      10.26383,
+      7.43229,
+      6.23102,
+      5.70396,
+      1.38443
+    ]
+  },
+  "showcase": [
+    {
+      "prompt": "a red rocket in space",
+      "valid": true,
+      "tokens": 280,
+      "shapes": 8,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\"><path d=\"M128 256 C198 256 256 198 256 128 C256 58 198 0 128 0 C58 0 0 58 0 128 C0 198 58 256 128 256\" fill=\"#cc3333\"/><path d=\"M128 54 C86 54 54 86 54 128 C54 170 86 202 128 202 C170 202 202 170 202 128 C202 86 170 54 128 54 Z M128 182 C98 182 74 158 74 128 C74 98 98 74 128 74 C158 74 182 98 182 128 C182 158 158 182 128 182 Z\" fill=\"#ffffff\"/><path d=\"M128 74 C98 74 74 98 74 128 C74 158 98 182 128 182 C158 182 182 158 182 128 C182 98 158 74 128 74 Z\" fill=\"#cc3333\"/><path d=\"M128 182 C98 182 74 158 74 128 C74 98 98 74 128 74 C158 74 182 98 182 128 C182 158 158 182 128 182 Z\" fill=\"#cc3333\"/><path d=\"M128 74 C98 74 74 98 74 128 C74 158 98 182 128 182 C158 182 182 158 182 128 C182 98 158 74 128 74 Z\" fill=\"#cc3333\"/><path d=\"M128 74 C98 74 74 98 74 128 C74 158 98 182 128 182 C158 182 182 158 182 128 C182 98 158 74 128 74 Z\" fill=\"#cc3333\"/><path d=\"M128 74 C98 74 74 98 74 128 C74 158 98 182 128 182 C158 182 182 158 182 128 C182 98 158 74 128 74 Z\" fill=\"#cc3333\"/><path d=\"M128 182\" fill=\"#cc3333\"/></svg>"
+    },
+    {
+      "prompt": "a castle on a hilltop",
+      "valid": true,
+      "tokens": 33,
+      "shapes": 4,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 154\"><rect x=\"76\" y=\"76\" width=\"102\" height=\"52\" fill=\"#888888\" stroke=\"#000000\" stroke-width=\"1\"/><rect x=\"92\" y=\"76\" width=\"72\" height=\"10\" fill=\"#888888\" stroke=\"#000000\" stroke-width=\"1\"/><rect x=\"92\" y=\"76\" width=\"72\" height=\"10\" fill=\"#888888\" stroke=\"#000000\" stroke-width=\"1\"/><rect x=\"92\" y=\"92\" width=\"72\" height=\"10\" fill=\"#888888\" stroke=\"#000000\" stroke-width=\"1\"/></svg>"
+    },
+    {
+      "prompt": "shark in open sea",
+      "valid": true,
+      "tokens": 30,
+      "shapes": 4,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 154\"><rect x=\"102\" y=\"52\" width=\"52\" height=\"76\" fill=\"#8d5524\" stroke=\"#000000\" stroke-width=\"1\"/><line x1=\"102\" y1=\"52\" x2=\"154\" y2=\"52\" stroke=\"#000000\" stroke-width=\"1\"/><line x1=\"102\" y1=\"76\" x2=\"154\" y2=\"76\" stroke=\"#000000\" stroke-width=\"1\"/><line x1=\"128\" y1=\"52\" x2=\"128\" y2=\"102\" stroke=\"#000000\" stroke-width=\"1\"/></svg>"
+    },
+    {
+      "prompt": "a yellow sun over blue ocean",
+      "valid": true,
+      "tokens": 34,
+      "shapes": 4,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 154\"><rect x=\"0\" y=\"0\" width=\"256\" height=\"154\" fill=\"#0000ff\"/><circle cx=\"128\" cy=\"76\" r=\"20\" fill=\"#ffff00\" stroke=\"#000000\" stroke-width=\"1\"/><polygon points=\"128,76 118,102 138,102\" fill=\"#ffff00\" stroke=\"#000000\" stroke-width=\"1\"/><polygon points=\"128,76 118,102 138,102\" fill=\"#ffff00\" stroke=\"#000000\" stroke-width=\"1\"/></svg>"
+    },
+    {
+      "prompt": "a green forest at sunset",
+      "valid": true,
+      "tokens": 34,
+      "shapes": 5,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 154\"><rect x=\"0\" y=\"0\" width=\"256\" height=\"154\" fill=\"#009900\"/><ellipse cx=\"128\" cy=\"92\" rx=\"20\" ry=\"10\" fill=\"#ffffff\" stroke=\"#000000\" stroke-width=\"1\"/><circle cx=\"128\" cy=\"82\" r=\"8\" fill=\"#ffffff\" stroke=\"#000000\" stroke-width=\"1\"/><rect x=\"126\" y=\"92\" width=\"2\" height=\"10\" fill=\"#009900\"/><rect x=\"130\" y=\"92\" width=\"2\" height=\"10\" fill=\"#009900\"/></svg>"
+    },
+    {
+      "prompt": "black panther",
+      "valid": true,
+      "tokens": 32,
+      "shapes": 4,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 154\"><ellipse cx=\"128\" cy=\"108\" rx=\"30\" ry=\"16\" fill=\"#ffffff\"/><circle cx=\"164\" cy=\"98\" r=\"10\" fill=\"#ffffff\"/><polygon points=\"168,88 164,80 158,88\" fill=\"#000000\"/><path d=\"M98 108 Q82 118 98 128\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2\"/></svg>"
+    },
+    {
+      "prompt": "a red sports car",
+      "valid": true,
+      "tokens": 30,
+      "shapes": 5,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 154\"><rect x=\"76\" y=\"112\" width=\"102\" height=\"16\" fill=\"#ff0000\"/><rect x=\"164\" y=\"102\" width=\"26\" height=\"16\" fill=\"#ff0000\"/><circle cx=\"92\" cy=\"128\" r=\"12\" fill=\"#000000\"/><circle cx=\"164\" cy=\"128\" r=\"12\" fill=\"#000000\"/><line x1=\"92\" y1=\"118\" x2=\"164\" y2=\"118\" stroke=\"#000000\" stroke-width=\"1.5\"/></svg>"
+    },
+    {
+      "prompt": "a lighthouse by the sea",
+      "valid": true,
+      "tokens": 44,
+      "shapes": 6,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 154\"><rect x=\"102\" y=\"76\" width=\"52\" height=\"40\" fill=\"#8d5524\" stroke=\"#000000\" stroke-width=\"1\"/><line x1=\"102\" y1=\"76\" x2=\"154\" y2=\"76\" stroke=\"#000000\" stroke-width=\"1\"/><line x1=\"128\" y1=\"66\" x2=\"128\" y2=\"52\" stroke=\"#000000\" stroke-width=\"1\"/><line x1=\"128\" y1=\"66\" x2=\"154\" y2=\"66\" stroke=\"#000000\" stroke-width=\"1\"/><line x1=\"128\" y1=\"52\" x2=\"128\" y2=\"26\" stroke=\"#000000\" stroke-width=\"1\"/><line x1=\"128\" y1=\"52\" x2=\"128\" y2=\"26\" stroke=\"#000000\" stroke-width=\"1\"/></svg>"
+    },
+    {
+      "prompt": "a snowy mountain peak",
+      "valid": true,
+      "tokens": 35,
+      "shapes": 4,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 154\"><rect x=\"0\" y=\"0\" width=\"256\" height=\"154\" fill=\"#888888\"/><polygon points=\"102,76 154,52 180,76 154,102 102,102\" fill=\"#888888\" stroke=\"#000000\" stroke-width=\"1\"/><line x1=\"128\" y1=\"76\" x2=\"128\" y2=\"102\" stroke=\"#000000\" stroke-width=\"1\"/><line x1=\"128\" y1=\"76\" x2=\"154\" y2=\"102\" stroke=\"#000000\" stroke-width=\"1\"/></svg>"
+    },
+    {
+      "prompt": "a sailboat on calm water",
+      "valid": true,
+      "tokens": 31,
+      "shapes": 4,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 154\"><rect x=\"0\" y=\"0\" width=\"256\" height=\"154\" fill=\"#0000ff\"/><polygon points=\"52,76 76,52 102,76 76,102\" fill=\"#888888\"/><rect x=\"76\" y=\"76\" width=\"102\" height=\"52\" fill=\"#888888\"/><polygon points=\"154,76 180,52 204,76\" fill=\"#888888\"/></svg>"
+    },
+    {
+      "prompt": "a red rocket launching into a dark starry night sky with bright orange exhaust flames and a yellow crescent moon",
+      "valid": true,
+      "tokens": 280,
+      "shapes": 55,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 154\"><rect x=\"0\" y=\"0\" width=\"256\" height=\"154\" fill=\"#ff0000\"/><circle cx=\"76\" cy=\"26\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"102\" cy=\"26\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"128\" cy=\"26\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"154\" cy=\"26\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"26\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/><circle cx=\"180\" cy=\"76\" r=\"16\" fill=\"#ff0000\"/></svg>"
+    },
+    {
+      "prompt": "a cute orange cat sitting on a green grassy hill under a light blue sky with white clouds and a smiling yellow sun",
+      "valid": true,
+      "tokens": 43,
+      "shapes": 7,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 154\"><rect x=\"0\" y=\"0\" width=\"256\" height=\"154\" fill=\"#009900\"/><ellipse cx=\"76\" cy=\"42\" rx=\"16\" ry=\"8\" fill=\"#ffffff\"/><ellipse cx=\"128\" cy=\"42\" rx=\"16\" ry=\"8\" fill=\"#ffffff\"/><ellipse cx=\"180\" cy=\"42\" rx=\"16\" ry=\"8\" fill=\"#ffffff\"/><ellipse cx=\"180\" cy=\"42\" rx=\"16\" ry=\"8\" fill=\"#ffffff\"/><ellipse cx=\"180\" cy=\"42\" rx=\"16\" ry=\"8\" fill=\"#ffffff\"/><ellipse cx=\"180\" cy=\"42\" rx=\"16\" ry=\"8\" fill=\"#ffffff\"/></svg>"
+    }
+  ]
+}

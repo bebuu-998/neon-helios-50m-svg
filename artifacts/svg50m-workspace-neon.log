@@ -1,0 +1,86 @@
+[{"stream_name":"stdout","time":13.922316293,"data":"[Data 1/4] Loading wexhi/text-to-svg (caption + description + svg)...\n"}
+,{"stream_name":"stderr","time":14.358889277,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":23.797095158,"data":"\rGenerating train split:   0%|          | 0/740161 [00:00\u003c?, ? examples/s]\rGenerating train split:   2%|▏         | 13025/740161 [00:00\u003c00:05, 126248.33 examples/s]\rGenerating train split:   5%|▌         | 38498/740161 [00:00\u003c00:04, 173450.88 examples/s]\rGenerating train split:  10%|█         | 76647/740161 [00:00\u003c00:03, 218242.04 examples/s]\rGenerating train split:  16%|█▌        | 114847/740161 [00:00\u003c00:02, 235070.44 examples/s]\rGenerating train split:  21%|██        | 153148/740161 [00:00\u003c00:02, 243176.06 examples/s]\rGenerating train split:  26%|██▌       | 191343/740161 [00:00\u003c00:02, 247404.14 examples/s]\rGenerating train split:  29%|██▉       | 216835/740161 [00:00\u003c00:02, 245330.62 examples/s]\rGenerating train split:  34%|███▍      | 255010/740161 [00:01\u003c00:01, 243674.27 examples/s]\rGenerating train split:  38%|███▊      | 280569/740161 [00:01\u003c00:01, 234398.78 examples/s]\rGenerating train split:  45%|████▍     | 331519/740161 [00:01\u003c00:01, 245334.17 examples/s]\rGenerating train split:  50%|████▉     | 369780/740161 [00:01\u003c00:01, 249000.75 examples/s]\rGenerating train split:  55%|█████▌    | 407915/740161 [00:01\u003c00:01, 251895.74 examples/s]\rGenerating train split:  62%|██████▏   | 458776/740161 [00:01\u003c00:01, 255793.85 examples/s]\rGenerating train split:  69%|██████▉   | 509715/740161 [00:02\u003c00:00, 256136.18 examples/s]\rGenerating train split:  74%|███████▍  | 547842/740161 [00:02\u003c00:00, 254685.21 examples/s]\rGenerating train split:  77%|███████▋  | 573245/740161 [00:02\u003c00:00, 253436.75 examples/s]\rGenerating train split:  83%|████████▎ | 611336/740161 [00:02\u003c00:00, 255888.60 examples/s]\rGenerating train split:  89%|████████▉ | 662272/740161 [00:02\u003c00:00, 254574.52 examples/s]\rGenerating train split:  95%|█████████▍| 700417/740161 [00:02\u003c00:00, 257361.75 examples/s]\rGenerating train split: 100%|█████████▉| 738598/740161 [00:02\u003c00:00, 257918.82 examples/s]\rGenerating train split: 100%|██████████| 740161/740161 [00:02\u003c00:00, 246979.54 examples/s]\n"}
+,{"stream_name":"stdout","time":23.829772371,"data":"[Data 1/4] Loaded 740,161 rows from wexhi/text-to-svg in 9.9s (cols=['caption', 'svg', 'description'])\n"}
+,{"stream_name":"stdout","time":43.580831946,"data":"[Data 1/4] Extracted 735,000 train + 5,161 val rows in 19.8s\n"}
+,{"stream_name":"stdout","time":43.580877989,"data":"[Data 2/4] Loading xingxm/SVGX-Core-250k text+svg columns via HTTP range-read Parquet (skipping image bytes)...\n"}
+,{"stream_name":"stdout","time":43.751222883,"data":"[Data 2/4] Found 10 auto-converted Parquet shards\n"}
+,{"stream_name":"stdout","time":169.149642311,"data":"[Data 2/4] Ingested 20,230 rows from SVGX-Core-250k in 125.6s\n"}
+,{"stream_name":"stdout","time":169.149684717,"data":"[Data 3/4] Loading starvector/svg-emoji...\n"}
+,{"stream_name":"stderr","time":174.274939217,"data":"\rGenerating train split:   0%|          | 0/8708 [00:00\u003c?, ? examples/s]\rGenerating train split:  80%|████████  | 7000/8708 [00:00\u003c00:00, 65998.58 examples/s]\rGenerating train split: 100%|██████████| 8708/8708 [00:00\u003c00:00, 76461.71 examples/s]\n"}
+,{"stream_name":"stderr","time":174.284549711,"data":"\rGenerating test split:   0%|          | 0/668 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 668/668 [00:00\u003c00:00, 74579.30 examples/s]\n"}
+,{"stream_name":"stderr","time":174.293718191,"data":"\rGenerating val split:   0%|          | 0/667 [00:00\u003c?, ? examples/s]\rGenerating val split: 100%|██████████| 667/667 [00:00\u003c00:00, 76558.50 examples/s]\n"}
+,{"stream_name":"stdout","time":174.37604025,"data":"[Data 3/4] Ingested 8,708 rows from svg-emoji in 5.2s\n"}
+,{"stream_name":"stdout","time":174.376066976,"data":"[Data 4/4] Streaming curated subset of starvector/text2svg-stack (40s cap)...\n"}
+,{"stream_name":"stdout","time":197.530168718,"data":"[Data 4/4] Streamed 100,000 candidate rows from text2svg-stack in 23.2s\n"}
+,{"stream_name":"stdout","time":197.530206869,"data":"[AST Compile] Compiling 863,938 train + 5,161 val SVGs on 4 CPU workers...\n"}
+,{"stream_name":"stdout","time":295.676370951,"data":"[AST Compile] Kept 201,845 clean train SVGs \u0026 1,175 clean val SVGs in 98.1s\n"}
+,{"stream_name":"stdout","time":297.005304973,"data":"[AST Compile] After dedup: 183,605 unique rich training SVGs\n"}
+,{"stream_name":"stdout","time":297.005342058,"data":"[BPE] Training 8,192-vocab English Prompt Byte-Level BPE tokenizer...\n"}
+,{"stream_name":"stdout","time":307.088531204,"data":"\n"}
+,{"stream_name":"stdout","time":307.146468651,"data":"\n"}
+,{"stream_name":"stdout","time":307.58260731,"data":"\n"}
+,{"stream_name":"stdout","time":307.636269419,"data":"[BPE] Trained 8,192-vocab prompt BPE in 10.6s\n"}
+,{"stream_name":"stdout","time":325.462779917,"data":"[Data] All datasets compiled \u0026 cached in 311.5s\n"}
+,{"stream_name":"stderr","time":327.728031513,"data":"\n"}
+,{"stream_name":"stderr","time":327.728066546,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":327.72807586,"data":"Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. \n"}
+,{"stream_name":"stderr","time":327.728080911,"data":"*****************************************\n"}
+,{"stream_name":"stdout","time":330.119738934,"data":"=== Helios-G2-50M Training Start | world_size=2 | device=cuda:0 ===\n"}
+,{"stream_name":"stderr","time":331.173263943,"data":"/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.\n"}
+,{"stream_name":"stderr","time":331.173296485,"data":"  return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":331.174648465,"data":"[rank0]:[W1216 15:48:54.056256497 ProcessGroupNCCL.cpp:5188] Guessing device ID based on global rank. This can cause a hang if rank to GPU mapping is heterogeneous. You can specify device_id in init_process_group()\n"}
+,{"stream_name":"stdout","time":332.081810999,"data":"[Dataset Ready] Train=183,605 | Val=1,175 | avg_svg_toks=112.2\n"}
+,{"stream_name":"stdout","time":334.175872703,"data":"[Model] Helios-G2-50M trainable parameters: 50,305,168 (50.305M)\n"}
+,{"stream_name":"stderr","time":344.721600067,"data":"[rank0]:[W1216 15:49:07.603942662 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())\n"}
+,{"stream_name":"stderr","time":344.793508095,"data":"[rank1]:[W1216 15:49:07.675862737 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())\n"}
+,{"stream_name":"stdout","time":346.778891029,"data":"[Step      1 | Ep 1 |  0.00m] ce=6.4035 aux=1.054 lr=1.00e-06 speed=0.14 step/s (1.6k tok/s)\n"}
+,{"stream_name":"stdout","time":508.809484833,"data":"[Step    250 | Ep 1 |  2.81m] ce=2.6087 aux=1.031 lr=2.50e-04 speed=1.48 step/s (23.0k tok/s)\n"}
+,{"stream_name":"stdout","time":672.95431281,"data":"[Step    500 | Ep 1 |  5.55m] ce=2.2139 aux=1.009 lr=5.00e-04 speed=1.50 step/s (23.0k tok/s)\n"}
+,{"stream_name":"stdout","time":765.738533847,"data":"  \u003e\u003e\u003e [VAL @ step 636 | 7.01m] valLoss=1.96676\n"}
+,{"stream_name":"stderr","time":765.738962936,"data":"/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.\n"}
+,{"stream_name":"stderr","time":765.738985225,"data":"  return func(*args, **kwargs)\n"}
+,{"stream_name":"stdout","time":836.51582909,"data":"[Step    750 | Ep 1 |  8.27m] ce=2.2009 aux=1.036 lr=7.50e-04 speed=1.51 step/s (22.8k tok/s)\n"}
+,{"stream_name":"stdout","time":997.521679416,"data":"[Step   1000 | Ep 1 | 10.96m] ce=1.9536 aux=1.007 lr=7.21e-04 speed=1.52 step/s (22.9k tok/s)\n"}
+,{"stream_name":"stdout","time":1158.108850097,"data":"[Step   1250 | Ep 1 | 13.63m] ce=1.8724 aux=1.064 lr=6.81e-04 speed=1.53 step/s (22.9k tok/s)\n"}
+,{"stream_name":"stdout","time":1185.229910415,"data":"  \u003e\u003e\u003e [VAL @ step 1285 | 14.00m] valLoss=1.61450\n"}
+,{"stream_name":"stdout","time":1319.673392635,"data":"[Step   1500 | Ep 2 | 16.33m] ce=1.8155 aux=1.002 lr=6.33e-04 speed=1.53 step/s (22.6k tok/s)\n"}
+,{"stream_name":"stdout","time":1480.290259361,"data":"[Step   1750 | Ep 2 | 19.00m] ce=1.6907 aux=1.013 lr=5.80e-04 speed=1.53 step/s (22.7k tok/s)\n"}
+,{"stream_name":"stdout","time":1605.537919201,"data":"  \u003e\u003e\u003e [VAL @ step 1932 | 21.01m] valLoss=1.45483\n"}
+,{"stream_name":"stdout","time":1651.235243047,"data":"[Step   2000 | Ep 2 | 21.85m] ce=1.5647 aux=1.019 lr=5.19e-04 speed=1.52 step/s (22.7k tok/s)\n"}
+,{"stream_name":"stdout","time":1810.979810621,"data":"[Step   2250 | Ep 2 | 24.51m] ce=1.9357 aux=1.008 lr=4.59e-04 speed=1.53 step/s (22.7k tok/s)\n"}
+,{"stream_name":"stdout","time":1971.828762907,"data":"[Step   2500 | Ep 2 | 27.19m] ce=1.7207 aux=1.003 lr=3.99e-04 speed=1.53 step/s (22.6k tok/s)\n"}
+,{"stream_name":"stdout","time":2024.956637169,"data":"  \u003e\u003e\u003e [VAL @ step 2576 | 28.00m] valLoss=1.36275\n"}
+,{"stream_name":"stdout","time":2135.991247109,"data":"[Step   2750 | Ep 2 | 29.93m] ce=1.6653 aux=1.000 lr=3.37e-04 speed=1.53 step/s (22.6k tok/s)\n"}
+,{"stream_name":"stdout","time":2296.166650285,"data":"[Step   3000 | Ep 3 | 32.60m] ce=1.4827 aux=1.006 lr=2.79e-04 speed=1.53 step/s (22.5k tok/s)\n"}
+,{"stream_name":"stdout","time":2445.501601191,"data":"  \u003e\u003e\u003e [VAL @ step 3227 | 35.01m] valLoss=1.29614\n"}
+,{"stream_name":"stdout","time":2460.586661933,"data":"[Step   3250 | Ep 3 | 35.34m] ce=1.5074 aux=1.036 lr=2.23e-04 speed=1.53 step/s (22.6k tok/s)\n"}
+,{"stream_name":"stdout","time":2623.792875071,"data":"[Step   3500 | Ep 3 | 38.06m] ce=1.3491 aux=1.012 lr=1.73e-04 speed=1.53 step/s (22.6k tok/s)\n"}
+,{"stream_name":"stdout","time":2782.572687176,"data":"[Step   3750 | Ep 3 | 40.71m] ce=1.5105 aux=1.001 lr=1.31e-04 speed=1.54 step/s (22.7k tok/s)\n"}
+,{"stream_name":"stdout","time":2865.045611871,"data":"  \u003e\u003e\u003e [VAL @ step 3873 | 42.00m] valLoss=1.25686\n"}
+,{"stream_name":"stdout","time":2947.620828293,"data":"[Step   4000 | Ep 3 | 43.46m] ce=1.5663 aux=1.001 lr=9.43e-05 speed=1.53 step/s (22.6k tok/s)\n"}
+,{"stream_name":"stdout","time":3109.199342768,"data":"[Step   4250 | Ep 3 | 46.15m] ce=1.3650 aux=1.002 lr=6.71e-05 speed=1.53 step/s (22.5k tok/s)\n"}
+,{"stream_name":"stdout","time":3270.605481646,"data":"[Step   4500 | Ep 4 | 48.83m] ce=1.5678 aux=1.039 lr=4.91e-05 speed=1.54 step/s (22.4k tok/s)\n"}
+,{"stream_name":"stdout","time":3285.035544665,"data":"  \u003e\u003e\u003e [VAL @ step 4515 | 49.01m] valLoss=1.24418\n"}
+,{"stream_name":"stdout","time":3438.149273686,"data":"[Step   4750 | Ep 4 | 51.63m] ce=1.4310 aux=1.004 lr=4.05e-05 speed=1.53 step/s (22.3k tok/s)\n"}
+,{"stream_name":"stdout","time":3499.151348439,"data":"[Final Eval] Using Raw weights: valLoss=1.23818 (ema=1.26368)\n"}
+,{"stream_name":"stdout","time":3504.27008337,"data":"  [Showcase] valid=True toks=280 shapes= 8 | a red rocket in space\n"}
+,{"stream_name":"stdout","time":3504.858827844,"data":"  [Showcase] valid=True toks= 33 shapes= 4 | a castle on a hilltop\n"}
+,{"stream_name":"stdout","time":3505.410564793,"data":"  [Showcase] valid=True toks= 30 shapes= 4 | shark in open sea\n"}
+,{"stream_name":"stdout","time":3506.037401103,"data":"  [Showcase] valid=True toks= 34 shapes= 4 | a yellow sun over blue ocean\n"}
+,{"stream_name":"stdout","time":3506.645735754,"data":"  [Showcase] valid=True toks= 34 shapes= 5 | a green forest at sunset\n"}
+,{"stream_name":"stdout","time":3507.278517903,"data":"  [Showcase] valid=True toks= 32 shapes= 4 | black panther\n"}
+,{"stream_name":"stdout","time":3507.806094761,"data":"  [Showcase] valid=True toks= 30 shapes= 5 | a red sports car\n"}
+,{"stream_name":"stdout","time":3508.578613628,"data":"  [Showcase] valid=True toks= 44 shapes= 6 | a lighthouse by the sea\n"}
+,{"stream_name":"stdout","time":3509.197135902,"data":"  [Showcase] valid=True toks= 35 shapes= 4 | a snowy mountain peak\n"}
+,{"stream_name":"stdout","time":3509.733773691,"data":"  [Showcase] valid=True toks= 31 shapes= 4 | a sailboat on calm water\n"}
+,{"stream_name":"stdout","time":3514.511831016,"data":"  [Showcase] valid=True toks=280 shapes=55 | a red rocket launching into a dark starry night sky with bri\n"}
+,{"stream_name":"stdout","time":3515.280364679,"data":"  [Showcase] valid=True toks= 43 shapes= 7 | a cute orange cat sitting on a green grassy hill under a lig\n"}
+,{"stream_name":"stdout","time":3515.853296606,"data":"=== DONE! steps=4,830 | tokens=70,398,246 | valLoss=1.23818 | validSvgRate=1.00 | wall=53.10m ===\n"}
+,{"stream_name":"stderr","time":3525.416953763,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3525.4169872,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3525.682927879,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3525.682954381,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3526.572617138,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3528.197955054,"data":"[NbConvertApp] Writing 892937 bytes to __results__.html\n"}
+]
